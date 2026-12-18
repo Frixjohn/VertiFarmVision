@@ -1,5 +1,5 @@
 /* ============================================================
-   layout.css — app shell, sidebar, header, grids, mobile tab bar
+   layout.css — h app shell, sidebar, header, grids, mobile tab bar
    ============================================================ */
 
 .app { display: flex; min-height: 100vh; }
