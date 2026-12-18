@@ -2,7 +2,7 @@ import { ENV_METRICS, NODES, getStatus } from "./thresholds";
 
 /**
  * Flat list of everything currently outside its optimal range, plus the
- * float-switch alarm. Drives the health summary on the Overview page.
+ * float-sweitch alarm. Drives the health summary on the Overview page.
  */
 export function computeIssues(nodes, reservoir) {
   const issues = [];
