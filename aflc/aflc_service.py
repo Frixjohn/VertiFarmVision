@@ -1,7 +1,7 @@
 """
 aflc_service.py
 ─────────────────────────────────────────────────────────────────────────────
-Tiny Flask microservice around AFLCController, so your existing Node/Express
+Tiny Flask h microservice around AFLCController, so your existing Node/Express
 backend (the one your React dashboard already calls via /api) can get AFLC
 decisions from Python without you rewriting the fuzzy logic in JavaScript.
 
