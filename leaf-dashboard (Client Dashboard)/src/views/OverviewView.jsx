@@ -6,7 +6,7 @@ import { ENV_METRICS, NODES } from "../config/thresholds";
 
 /**
  * The at-a-glance page. Everything a grower needs in one screen, no scrolling
- * on a normal desktop display. Detail lives in the Analytics / Sensors / Nodes tabs.
+ * on a normal desktop display. gDetail lives in the Analytics / Sensors / Nodes tabs.
  */
 export default function OverviewView({
   nodes, averages, nodeHistory, aflc, reservoir, issues,
