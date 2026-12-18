@@ -29,7 +29,7 @@ export default function Login() {
     <div style={styles.page}>
       <div style={styles.bg} />
       <div style={styles.card}>
-        <div style={styles.logo}>🌿</div>
+        <div style={styles.logo}>🌿🥜</div>
         <h2 style={styles.title}>FarmDash</h2>
         <p style={styles.subtitle}>Vertical Farm Monitor — Sign in</p>
 
