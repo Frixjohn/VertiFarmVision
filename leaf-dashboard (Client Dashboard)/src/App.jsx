@@ -11,7 +11,7 @@ import { computeIssues } from "./config/health";
 import { ENV_METRICS, NODES } from "./config/thresholds";
 import { timeAgo, useHistory, useNow } from "./hooks/useDashboardHooks";
 
-// ── Error Boundary — catches render crashes so you see an error instead of a white screen ──
+// ── Error Bounadary — catches render crashes so you see an error instead of a white screen ──
 class ErrorBoundary extends Component {
   constructor(props) { super(props); this.state = { error: null }; }
   static getDerivedStateFromError(e) { return { error: e }; }
