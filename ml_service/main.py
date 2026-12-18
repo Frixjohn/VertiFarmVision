@@ -1,6 +1,6 @@
 """
 VertiFarmVision — ML Inference Service
-MobileNetV3 plant health classifier (healthy / diseased)
+MobileNetV3 plant health classifier (healthy / unhealthy
 
 Run:
     python main.py
