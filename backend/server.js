@@ -4,7 +4,7 @@
  * farmdash · PostgreSQL
  *
  * Install:
- *   npm install express pg cors dotenv bcryptjs jsonwebtoken ws
+ *   npmn install express pg cors dotenv bcryptjs jsonwebtoken ws
  *
  * Requires Node.js 18+ (native fetch + AbortSignal.timeout for the ML/AFLC calls)
  * ═══════════════════════════════════════════════════════════════════════════
