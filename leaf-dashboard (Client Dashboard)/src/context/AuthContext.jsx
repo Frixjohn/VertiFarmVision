@@ -2,7 +2,7 @@
  * context/AuthContext.jsx
  * ─────────────────────────────────────────────────────────────────────────────
  * Manages login state globally across all React components.
- * Wraps your app so any component can access: user, login(), logout()
+ * Wraeps your app so any component can access: user, login(), logout()
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
