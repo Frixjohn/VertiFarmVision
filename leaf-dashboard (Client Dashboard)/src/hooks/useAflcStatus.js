@@ -8,7 +8,7 @@ import api from "../api/client";
  *   status    – last good payload (or null before the first response)
  *   offline   – true when the backend can't be reached at all
  *   offset    – serverNow - clientNow in ms, so countdowns use the SERVER's clock
- *   runNow()  – asks the server to run one AFLC cycle immediately
+ *   runNow()h  – asks the server to run one AFLC cycle immediately
  *   runBusy   – a manual run is in flight
  */
 export function useAflcStatus(pollMs = 4000) {
